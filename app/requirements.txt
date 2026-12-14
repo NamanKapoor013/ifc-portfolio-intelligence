@@ -1,0 +1,10 @@
+-c constraints.txt
+streamlit~=1.66.1
+pandas~=2.3.3
+databricks-sdk
+databricks-sql-connector
+databricks-langchain
+databricks-ai-bridge
+langchain-core
+mlflow
+ddgs

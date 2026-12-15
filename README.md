@@ -4,6 +4,20 @@
 
 A team-built proof of concept developed at Rotman School of Management for the **Accenture × Databricks Forward Deployed: Agentic Innovation Challenge**. Designed around a case scenario for the IFC CFO Office; not an official IFC product or production deployment.
 
+![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?logo=databricks&logoColor=white)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-2563EB)
+![Agentic AI](https://img.shields.io/badge/Agentic%20AI-GPT--OSS%20120B-16835D)
+
+## Product demo
+
+[![CFO Office Dashboard — click to open the project demo](assets/screenshots/cfo-dashboard.png)](03_demo/project-demo.mp4)
+
+**[Watch or download the full team walkthrough (2:57)](03_demo/project-demo.mp4)**
+
+*All application screenshots and financial figures shown here use the synthetic challenge dataset. The video is a team presentation, not an official IFC product demonstration.*
+
 ## Overview
 
 Investment teams need consistent portfolio metrics, traceable evidence and a clear indication of when an AI-generated recommendation requires human review. This project combines a Streamlit application, governed SQL functions and a tool-calling AI agent to address these needs.
@@ -27,6 +41,41 @@ These are findings documented by the team using the synthetic challenge dataset,
 - **IFC Intelligence:** natural-language questions using Genie and a custom GPT-OSS 120B tool-calling agent, with supporting SQL evidence and human-review flags.
 
 The core design principle is to use SQL for financial arithmetic and the language model for planning and communicating answers. Automated checks compare numbers with tool outputs; they are heuristic, not a guarantee of correctness.
+
+## Application walkthrough
+
+### CFO Office Dashboard
+
+Executive portfolio metrics, ranked client relationships and industry-level disbursement analysis.
+
+<details>
+<summary>View industry performance and additional ranked relationships</summary>
+
+![Industry performance](assets/screenshots/industry-performance.png)
+
+</details>
+
+### Client Assessment
+
+Client-level overview with project counts and performance indicators, backed by governed client evidence functions.
+
+![Client Assessment](assets/screenshots/client-assessment.png)
+
+### Portfolio Explorer
+
+Filter and inspect project records by region, country, industry, status and risk rating. The visible preview is capped at 2,000 rows and is not the total portfolio.
+
+![Portfolio Explorer](assets/screenshots/portfolio-explorer.png)
+
+### IFC Intelligence — AI assistant
+
+Ask contextual portfolio questions using natural language.
+
+![AI assistant interface](assets/screenshots/ai-assistant.png)
+
+Example response: active projects flagged for attention, with disbursement values, risk ratings and performance status. Recommendations require human validation.
+
+![AI response with project-level results](assets/screenshots/ai-response.png)
 
 ## Architecture
 
@@ -58,8 +107,8 @@ Databricks Apps, Streamlit, Python, SQL, Spark, Unity Catalog, Genie, Databricks
 | `01_data/` | Data ingestion, cleaning and integration |
 | `02_agent/` | Governed functions and original agent notebook versions |
 | `04_answers/` | Analysis for the three challenge workstreams |
-| `assets/` | Original architecture and technical documentation |
-| `03_demo/` | Demo availability note |
+| `assets/` | Original architecture, technical documentation and application screenshots |
+| `03_demo/` | Team walkthrough video and viewing notes |
 
 ## Reproducing the project
 
